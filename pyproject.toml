@@ -41,7 +41,7 @@ Repository = "https://github.com/google/python-fire"
 
 [project.optional-dependencies]
 test = [
-    "setuptools<=80.9.0",
+    "setuptools<=80.10.2",
     "pip",
     "pylint<3.3.7",
     "pytest<=8.3.5",
